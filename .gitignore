@@ -1,0 +1,49 @@
+# Build results
+bin/
+obj/
+out/
+Debug/
+Release/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# Logs
+*.log
+
+# npm packages
+node_modules/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+project.lock.json
+
+# Others
+*.cache
+*.config
+*.dbmdl
+*.jfm
+*.pdb
+
+
+
+# macOS system files
+.DS_Store
